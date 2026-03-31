@@ -1,0 +1,14 @@
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\bin\Debug\net10.0\TwoCoins.exe
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\bin\Debug\net10.0\TwoCoins.deps.json
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\bin\Debug\net10.0\TwoCoins.runtimeconfig.json
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\bin\Debug\net10.0\TwoCoins.dll
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\bin\Debug\net10.0\TwoCoins.pdb
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\obj\Debug\net10.0\TwoCoins.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\obj\Debug\net10.0\TwoCoins.AssemblyInfoInputs.cache
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\obj\Debug\net10.0\TwoCoins.AssemblyInfo.cs
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\obj\Debug\net10.0\TwoCoins.csproj.CoreCompileInputs.cache
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\obj\Debug\net10.0\TwoCoins.dll
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\obj\Debug\net10.0\refint\TwoCoins.dll
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\obj\Debug\net10.0\TwoCoins.pdb
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\obj\Debug\net10.0\TwoCoins.genruntimeconfig.cache
+C:\Users\kiell\Desktop\Exercise\Csharp\TwoCoins\obj\Debug\net10.0\ref\TwoCoins.dll
